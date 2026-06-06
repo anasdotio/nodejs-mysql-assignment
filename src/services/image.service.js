@@ -9,7 +9,5 @@ export const compressImage = async (imageBuffer) => {
     .jpeg({ quality: 80 })
     .toBuffer();
 
-  console.log(compressedBuffer);
-
   return compressedBuffer;
 };

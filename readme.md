@@ -80,7 +80,7 @@ src/
 ### Clone Project
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/anasdotio/nodejs-mysql-assignment.git
 cd nodejs-mysql-assignment
 ```
 
